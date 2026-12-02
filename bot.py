@@ -76,7 +76,7 @@ def analyze_sport(message):
         )
 
         ai_response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt,
         )
         bot.send_message(message.chat.id, ai_response.text)
