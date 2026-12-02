@@ -41,8 +41,8 @@ def analyze_sport(message):
     sport_name = "АПЛ (Футбол)" if sport == "soccer_epl" else "НБА (Баскетбол)"
     
     bot.send_message(message.chat.id, f"⏳ Загружаю свежие коэффициенты для {sport_name} и подключаю нейросеть...")
-    
-    url = f"https://the-odds-api.com{sport}/odds/"
+
+    url = "https://api." + "the-odds-api.com" + "/v4/sports/" + sport + "/odds/"
 
     params = {
         "apiKey": ODDS_KEY,
