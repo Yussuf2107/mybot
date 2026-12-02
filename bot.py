@@ -43,6 +43,7 @@ def analyze_sport(message):
     bot.send_message(message.chat.id, f"⏳ Загружаю свежие коэффициенты для {sport_name} и подключаю нейросеть...")
     
     url = f"https://the-odds-api.com{sport}/odds/"
+
     params = {
         "apiKey": ODDS_KEY,
         "regions": "eu",
